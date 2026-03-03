@@ -116,7 +116,7 @@ jobs:
         env:
           VSIX_PATH: ${{ steps.create_vsix.outputs.vsixPath }}
       - name: Generate provenance attestation
-        uses: actions/attest-build-provenance@v3
+        uses: actions/attest-build-provenance@v4
         with:
           subject-path: ${{ steps.create_vsix.outputs.vsixPath }}
       - name: Generate SBOM attestation
